@@ -1,0 +1,11 @@
+# Duplicate Excel export of Loan_default.csv (kept out of Git to avoid ~29.8 MB redundancy)
+Datasource/Loan_default.xlsx
+
+# OS / Office / Power BI temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx
+~$*.csv
+~$*.pbix
+*.tmp
